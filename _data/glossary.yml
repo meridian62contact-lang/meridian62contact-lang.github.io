@@ -1315,3 +1315,165 @@
 - term: "Structural revenue growth"
   definition: "Growth resulting from longer-term business developments, such as investment in new capabilities or expansion of client relationships, rather than temporary favourable market conditions."
   sector: "financials-banks"
+
+# ---------- Added from the 30 November 2026 release ----------
+
+- term: "Ammonia"
+  definition: "A nitrogen-containing chemical used as a raw material in fertiliser production."
+  sector: "chemicals"
+
+- term: "Urea"
+  definition: "A nitrogen-rich compound manufactured using ammonia and widely used as a fertiliser."
+  sector: "chemicals"
+
+- term: "Curtailment"
+  definition: "A temporary reduction in production."
+  sector: "chemicals"
+
+- term: "Integrated production"
+  definition: "A manufacturing system in which the output of one process is used as the raw material for another."
+  sector: "chemicals"
+
+- term: "Downstream production"
+  definition: "Later manufacturing stages that convert raw materials into finished products."
+  sector: "chemicals"
+
+- term: "Margin"
+  definition: "The difference between revenue and the relevant costs of generating it."
+  sector: "chemicals"
+
+- term: "MMBtu"
+  definition: "One million British thermal units, a measure of energy commonly used in natural gas pricing."
+  sector: "chemicals"
+
+- term: "Henry Hub"
+  definition: "A major US natural gas trading hub used as a benchmark for gas prices."
+  sector: "chemicals"
+
+- term: "Net debt-to-EBITDA ratio"
+  definition: "A measure of a company's debt relative to its operating earnings."
+  sector: "chemicals"
+
+- term: "FDA clearance"
+  definition: "Permission from the US regulator to market a medical device."
+  sector: "healthcare-services-medical-equipment"
+
+- term: "Robotic-assisted surgery"
+  definition: "An operation in which the surgeon controls instruments held on robotic arms."
+  sector: "healthcare-services-medical-equipment"
+
+- term: "Soft-tissue surgery"
+  definition: "Operations on organs, muscle and other tissue that is not bone."
+  sector: "healthcare-services-medical-equipment"
+
+- term: "General surgery"
+  definition: "Operations on the digestive system and abdominal wall, such as the gallbladder, bowel and hernias."
+  sector: "healthcare-services-medical-equipment"
+
+- term: "Gastric bypass"
+  definition: "An operation that reroutes the stomach and small intestine to reduce how much food the body takes in."
+  sector: "healthcare-services-medical-equipment"
+
+- term: "Hernia repair"
+  definition: "An operation to close a gap in muscle through which tissue has pushed."
+  sector: "healthcare-services-medical-equipment"
+
+- term: "Appendicectomy"
+  definition: "Surgical removal of the appendix."
+  sector: "healthcare-services-medical-equipment"
+
+- term: "Small bowel resection"
+  definition: "Surgical removal of a section of the small intestine."
+  sector: "healthcare-services-medical-equipment"
+
+- term: "Instrument"
+  definition: "A tool fitted to the end of a robotic arm, such as jaws, scissors or a vessel sealer."
+  sector: "healthcare-services-medical-equipment"
+
+- term: "Wristed instrument"
+  definition: "An instrument whose tip bends and rotates like a human wrist."
+  sector: "healthcare-services-medical-equipment"
+
+- term: "Forceps, needle drivers and graspers"
+  definition: "Tools for holding tissue, passing surgical needles and gripping."
+  sector: "healthcare-services-medical-equipment"
+
+- term: "Monopolar and bipolar"
+  definition: "Two ways of passing electrical current through tissue to cut or seal it."
+  sector: "healthcare-services-medical-equipment"
+
+- term: "Stapler"
+  definition: "A device that closes or joins tissue with small metal staples."
+  sector: "healthcare-services-medical-equipment"
+
+- term: "Ultrasonic device"
+  definition: "An instrument that cuts and seals tissue using high-frequency vibration."
+  sector: "healthcare-services-medical-equipment"
+
+- term: "Energy platform"
+  definition: "The generator that supplies electrical energy to an instrument."
+  sector: "healthcare-services-medical-equipment"
+
+- term: "Thermal spread"
+  definition: "Heat travelling from an instrument into nearby tissue."
+  sector: "healthcare-services-medical-equipment"
+
+- term: "Modular"
+  definition: "Made of separate parts that can be used in different combinations."
+  sector: "healthcare-services-medical-equipment"
+
+- term: "Installation"
+  definition: "A system placed and set up in a hospital."
+  sector: "healthcare-services-medical-equipment"
+
+- term: "Fiscal year"
+  definition: "Medtronic's financial year, which ends in April."
+  sector: "healthcare-services-medical-equipment"
+
+- term: "Results call"
+  definition: "The call in which company management discusses its latest results with analysts."
+  sector: "healthcare-services-medical-equipment"
+
+- term: "Investor day"
+  definition: "A company event where management sets out its plans to investors."
+  sector: "healthcare-services-medical-equipment"
+
+- term: "Vessel sealing"
+  definition: "The use of energy to close blood vessels and control bleeding during surgery."
+  sector: "healthcare-services-medical-equipment"
+
+- term: "Surgical utilisation"
+  definition: "How frequently a surgical system is used to perform operations."
+  sector: "healthcare-services-medical-equipment"
+
+- term: "Federal Aviation Administration (FAA)"
+  definition: "The US government agency responsible for regulating civil aviation safety."
+  sector: "aerospace-defence"
+
+- term: "National Transportation Safety Board (NTSB)"
+  definition: "An independent US agency that investigates transport accidents."
+  sector: "aerospace-defence"
+
+- term: "Regulatory oversight"
+  definition: "Monitoring by an official authority to ensure companies comply with relevant standards and regulations."
+  sector: "aerospace-defence"
+
+- term: "Audit"
+  definition: "A formal examination of an organisation's processes and compliance with requirements."
+  sector: "aerospace-defence"
+
+- term: "List price"
+  definition: "The advertised price of a product before negotiated discounts."
+  sector: "aerospace-defence"
+
+- term: "Production ramp"
+  definition: "A gradual increase in manufacturing output."
+  sector: "aerospace-defence"
+
+- term: "Airworthiness certificate"
+  definition: "An official document confirming that an aircraft meets the requirements for safe operation."
+  sector: "aerospace-defence"
+
+- term: "52-week low"
+  definition: "The lowest price at which a company's shares have traded over the preceding year."
+  sector: "aerospace-defence"
