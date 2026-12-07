@@ -1477,3 +1477,193 @@
 - term: "52-week low"
   definition: "The lowest price at which a company's shares have traded over the preceding year."
   sector: "aerospace-defence"
+
+# ---------- Added from the 7 December 2026 release ----------
+
+- term: "Final investment decision"
+  definition: "The point at which a company formally commits the money to build a project."
+  sector: "energy-utilities"
+
+- term: "Full notice to proceed"
+  definition: "The instruction that lets the construction contractor start full building work."
+  sector: "energy-utilities"
+
+- term: "Liquefaction train"
+  definition: "One self-contained processing line that cools gas into LNG."
+  sector: "energy-utilities"
+
+- term: "Debottlenecking"
+  definition: "Small upgrades that raise the output of existing equipment."
+  sector: "energy-utilities"
+
+- term: "Boil-off gas"
+  definition: "LNG that turns back into gas because heat leaks into its storage tank."
+  sector: "energy-utilities"
+
+- term: "Re-liquefaction"
+  definition: "Cooling boil-off gas so that it becomes liquid again."
+  sector: "energy-utilities"
+
+- term: "Term loan"
+  definition: "A bank loan repaid over a fixed period."
+  sector: "energy-utilities"
+
+- term: "Billion cubic feet per day"
+  definition: "A unit for measuring the volume of gas flowing out of a plant each day."
+  sector: "energy-utilities"
+
+- term: "Process yield"
+  definition: "The share of the raw material entering a plant that leaves as finished product."
+  sector: "energy-utilities"
+
+- term: "Industrial gases"
+  definition: "Gases such as oxygen, nitrogen, hydrogen and helium that are produced at large scale and supplied to factories, refineries, hospitals and chipmakers."
+  sector: "industrials-capital-goods-transport"
+
+- term: "Clean energy projects"
+  definition: "Air Products' large low-carbon hydrogen and ammonia projects, such as Louisiana, NEOM and Edmonton."
+  sector: "industrials-capital-goods-transport"
+
+- term: "Air separation unit"
+  definition: "A plant that cools air until it turns liquid and then separates it into nitrogen, oxygen and argon."
+  sector: "industrials-capital-goods-transport"
+
+- term: "Distillation"
+  definition: "Separating a liquid mixture by boiling it, because each component boils at a different temperature."
+  sector: "industrials-capital-goods-transport"
+
+- term: "Design flow"
+  definition: "The amount of gas a plant was built to produce."
+  sector: "industrials-capital-goods-transport"
+
+- term: "On-site plant"
+  definition: "A plant built at or next to the customer's site that supplies it directly, usually by pipeline."
+  sector: "industrials-capital-goods-transport"
+
+- term: "Minimum purchase requirement"
+  definition: "A contract term under which the customer pays for an agreed amount of product whether or not it uses it (also called take-or-pay)."
+  sector: "industrials-capital-goods-transport"
+
+- term: "Fab"
+  definition: "A semiconductor fabrication plant, where chips are made."
+  sector: "industrials-capital-goods-transport"
+
+- term: "Parts per billion"
+  definition: "A measure of how much impurity is in a gas; one part per billion is one molecule of impurity in a billion."
+  sector: "industrials-capital-goods-transport"
+
+- term: "Theoretical stage"
+  definition: "One ideal step of separation in a distillation column; more stages give a purer product."
+  sector: "industrials-capital-goods-transport"
+
+- term: "Qualification (requalify)"
+  definition: "The testing a chipmaker must complete before using a new gas supply in production, to confirm it meets its purity standard."
+  sector: "industrials-capital-goods-transport"
+
+- term: "Carbon capture"
+  definition: "Equipment that removes carbon dioxide from a plant's gas streams so it can be stored instead of released."
+  sector: "industrials-capital-goods-transport"
+
+- term: "Offtake agreement"
+  definition: "A contract in which a buyer agrees in advance to purchase a project's output."
+  sector: "industrials-capital-goods-transport"
+
+- term: "Pre-tax charge"
+  definition: "A one-off cost, such as writing down the value of a cancelled project, recorded before tax is deducted."
+  sector: "industrials-capital-goods-transport"
+
+- term: "Net cash flow"
+  definition: "The cash left after operating cash flow has paid for capital expenditure and dividends."
+  sector: "industrials-capital-goods-transport"
+
+- term: "Takeover premium"
+  definition: "How much more a buyer pays per share than the share's recent market price."
+  sector: "pharmaceuticals-biotech-life-sciences"
+
+- term: "Unaffected share price"
+  definition: "The share price before news or rumours of a takeover pushed it up."
+  sector: "pharmaceuticals-biotech-life-sciences"
+
+- term: "Bronchiectasis"
+  definition: "A long-term lung disease in which the airways are permanently widened, so mucus builds up and infections keep returning."
+  sector: "pharmaceuticals-biotech-life-sciences"
+
+- term: "Non-cystic fibrosis bronchiectasis"
+  definition: "Bronchiectasis that is not caused by the inherited disease cystic fibrosis."
+  sector: "pharmaceuticals-biotech-life-sciences"
+
+- term: "Protease"
+  definition: "An enzyme that breaks down proteins; in bronchiectasis, they damage the airway lining."
+  sector: "pharmaceuticals-biotech-life-sciences"
+
+- term: "Enzyme"
+  definition: "A protein that speeds up a particular chemical reaction in the body."
+  sector: "pharmaceuticals-biotech-life-sciences"
+
+- term: "DPP1"
+  definition: "The enzyme that activates the damaging proteases in white blood cells; Brinsupri blocks it."
+  sector: "pharmaceuticals-biotech-life-sciences"
+
+- term: "COPD"
+  definition: "Chronic obstructive pulmonary disease, a long-term lung disease that makes breathing difficult."
+  sector: "pharmaceuticals-biotech-life-sciences"
+
+- term: "Patent expiry"
+  definition: "The date after which other companies may legally make and sell copies of a drug."
+  sector: "pharmaceuticals-biotech-life-sciences"
+
+- term: "Bridge loan"
+  definition: "A short-term loan that covers a large payment until longer-term financing is arranged."
+  sector: "pharmaceuticals-biotech-life-sciences"
+
+- term: "Competition regulator"
+  definition: "A government body that checks whether a takeover would reduce competition."
+  sector: "pharmaceuticals-biotech-life-sciences"
+
+- term: "Minutes"
+  definition: "The official written record of a Fed policy meeting, published three weeks later."
+  sector: "macro-rates-fx"
+
+- term: "Target range"
+  definition: "The band the Fed sets for the federal funds rate."
+  sector: "macro-rates-fx"
+
+- term: "Dissent"
+  definition: "A vote against the decision the majority of the committee takes."
+  sector: "macro-rates-fx"
+
+- term: "PCE price index"
+  definition: "A US measure of how fast the prices of things households buy are rising."
+  sector: "macro-rates-fx"
+
+- term: "Headline inflation"
+  definition: "Inflation measured across everything households buy, including food and energy."
+  sector: "macro-rates-fx"
+
+- term: "Core inflation"
+  definition: "Inflation excluding food and energy, whose prices swing more."
+  sector: "macro-rates-fx"
+
+- term: "Real policy rate"
+  definition: "The central bank's interest rate minus inflation."
+  sector: "macro-rates-fx"
+
+- term: "Neutral rate"
+  definition: "The interest rate at which policy neither speeds up nor slows down the economy."
+  sector: "macro-rates-fx"
+
+- term: "Longer-run rate"
+  definition: "The interest rate Fed policymakers expect once the economy has settled, used as their estimate of the neutral rate."
+  sector: "macro-rates-fx"
+
+- term: "Restrictive"
+  definition: "Interest rates high enough to slow spending and bring inflation down."
+  sector: "macro-rates-fx"
+
+- term: "Summary of Economic Projections"
+  definition: "Fed policymakers' forecasts for growth, inflation and interest rates, published four times a year."
+  sector: "macro-rates-fx"
+
+- term: "CPI"
+  definition: "The Consumer Price Index, the most widely reported US inflation measure."
+  sector: "macro-rates-fx"
