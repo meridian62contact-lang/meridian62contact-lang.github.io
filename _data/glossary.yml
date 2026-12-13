@@ -1667,3 +1667,69 @@
 - term: "CPI"
   definition: "The Consumer Price Index, the most widely reported US inflation measure."
   sector: "macro-rates-fx"
+
+# ---------- Added from the 14 December 2026 release ----------
+
+- term: "Active electrical cable (AEC)"
+  definition: "A copper cable containing electronic chips that restore electrical signals, allowing data to travel further at high speeds."
+  sector: "technology-semiconductors"
+
+- term: "Optical cable"
+  definition: "A cable that transmits information using light instead of electrical signals."
+  sector: "technology-semiconductors"
+
+- term: "Optical transceiver"
+  definition: "A device that converts electrical signals into light signals and vice versa."
+  sector: "technology-semiconductors"
+
+- term: "Signal degradation"
+  definition: "The weakening or distortion of a signal as it travels through a connection."
+  sector: "technology-semiconductors"
+
+- term: "Adjusted gross margin"
+  definition: "A measure of gross margin that excludes certain accounting expenses."
+  sector: "technology-semiconductors"
+
+- term: "Customer concentration"
+  definition: "Dependence on a small number of customers for a large proportion of revenue."
+  sector: "technology-semiconductors"
+
+- term: "Supplier qualification"
+  definition: "The process of testing and approving a supplier's products before using them commercially."
+  sector: "technology-semiconductors"
+
+- term: "Bargaining power"
+  definition: "The ability of a buyer or supplier to negotiate more favourable prices or contractual terms."
+  sector: "technology-semiconductors"
+
+- term: "Financial year"
+  definition: "The government's accounting year, which runs from 1 April to 31 March."
+  sector: "financials-banks"
+
+- term: "Motor finance charge"
+  definition: "Money Lloyds set aside to pay for a regulator's scheme to compensate people who were mis-sold car loans."
+  sector: "financials-banks"
+
+- term: "Half-year accounts"
+  definition: "A company's published accounts for the first six months of its year."
+  sector: "financials-banks"
+
+- term: "Tax note"
+  definition: "The page in a company's accounts that explains how its profit becomes its tax bill."
+  sector: "financials-banks"
+
+- term: "Tax rate"
+  definition: "The share of its profit that a company pays in tax."
+  sector: "financials-banks"
+
+- term: "Tax at 31%"
+  definition: "The 25% corporation tax that all large companies pay on their profits plus the 6% surcharge, against 28% with the surcharge at 3%."
+  sector: "financials-banks"
+
+- term: "Medium term"
+  definition: "The next few years."
+  sector: "financials-banks"
+
+- term: "Hedge earnings"
+  definition: "The income Lloyds earns from its structural hedge."
+  sector: "financials-banks"
